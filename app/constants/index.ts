@@ -19,12 +19,12 @@ export const navLinks = [
 
 const services = [
 	{
-		title: "App Developer",
-		icon: "/mobile.webp",
-	},
-	{
 		title: "Full Stack Web Developer",
 		icon: "/web.webp",
+	},
+	{
+		title: "App Developer",
+		icon: "/mobile.webp",
 	},
 	{
 		title: "Software Engineer",
@@ -90,17 +90,17 @@ const technologies = [
 const experiences = [
 	{
 		title: "Software Developer",
-		company_name: "ARIA Software",
-		icon: "/company/aria.png",
+		company_name: "Hyparz",
+		icon: "/company/hyparz.png",
 		iconBg: "#383E56",
-		date: "Jan 2023 -  Jul 2024",
+		date: "October 2020 - June 2025",
 		points: [
-			"Developed hybrid mobile applications using React Native Expo.",
-			"Built responsive React and Next.js frontends for SaaS dashboards and admin panels.",
-			"Created 3D configurator & interactive animations using Three.js.",
-			"Developed reusable components and managed state using Redux Toolkit.",
-			"Integrated REST APIs and Firebase backend to ensure seamless user experience.",
-			"Worked closely with UX designers to convert Figma designs into clean Tailwind-based UI."
+			"Designed and maintained databased using Python and developed a Python based API (REstful Web services) using Django, Flask, SQL Alchemy, and PostgreSQL",
+			"Developed dynamic responsive web applications by integrating Angular, React with BootStrap which is further integrated with web services, and Vue.js.",
+			"Created static pages using Gatsby and used GraphQL to fetch data from the headless CMS - Contentful.",
+			"Developed web applications running on Node.js using Express/Nest frameworks, Vue.js, and Backbone.js with Mustache.js for frontend MVC/templating.",
+			"Got involved in cross-platform mobile application using React Native + TypeScript, Redux, and Flex and handled PWA as well.",
+			"Implemented AWS solutions using S3, RDS, EBS, Elastic Load Balancer, and Auto scaling groups and developed intranet portal for managing EC2 servers using Python."
 		],
 	},
 	{

@@ -5,7 +5,7 @@ import React from "react";
 const ResumeButton = () => {
 	return (
 		<Link
-			href="/resume/Osmel_Trillo_resume.pdf"
+			href="/resume/wyatt_wyckoff_resume.pdf"
 			target="_blank"
 			download
 		>

@@ -34,16 +34,8 @@ const services = [
 
 const technologies = [
 	{
-		name: "React Native",
-		icon: "/tech/react-native.webp",
-	},
-	{
-		name: "Expo",
-		icon: "/tech/expo-logo.svg",
-	},
-	{
-		name: "JavaScript",
-		icon: "/tech/javascript.webp",
+		name: "Vue.js",
+		icon: "/tech/vuejs.png",
 	},
 	{
 		name: "TypeScript",
@@ -54,16 +46,33 @@ const technologies = [
 		icon: "/tech/reactjs.webp",
 	},
 	{
+		name: "Nodejs",
+		icon: "/tech/nodejs.png",
+	},
+	{
+		name: "Expo",
+		icon: "/tech/expo.png",
+	},
+
+	{
 		name: "Next.JS",
 		icon: "/tech/nextjs.svg",
 	},
 	{
-		name: "Redux Toolkit",
-		icon: "/tech/redux.webp",
+		name: "Python",
+		icon: "/tech/python.png",
 	},
 	{
-		name: "Tailwind CSS",
-		icon: "/tech/tailwind.webp",
+		name: "Django",
+		icon: "/tech/django.png",
+	},
+	{
+		name: "AWS",
+		icon: "/tech/aws.png",
+	},
+	{
+		name: "Shopify",
+		icon: "/tech/shopify.png",
 	},
 	{
 		name: "Three JS",
@@ -72,14 +81,6 @@ const technologies = [
 	{
 		name: "git",
 		icon: "/tech/git.webp",
-	},
-	{
-		name: "Flutter",
-		icon: "/tech/flutter.png",
-	},
-	{
-		name: "Swift",
-		icon: "/tech/swift.png",
 	},
 	{
 		name: "Mapbox",
@@ -93,7 +94,7 @@ const experiences = [
 		company_name: "Hyparz",
 		icon: "/company/hyparz.png",
 		iconBg: "#383E56",
-		date: "October 2020 - June 2025",
+		date: "Oct 2020 - Jun 2025",
 		points: [
 			"Designed and maintained databased using Python and developed a Python based API (REstful Web services) using Django, Flask, SQL Alchemy, and PostgreSQL",
 			"Developed dynamic responsive web applications by integrating Angular, React with BootStrap which is further integrated with web services, and Vue.js.",
@@ -104,31 +105,17 @@ const experiences = [
 		],
 	},
 	{
-		title: "Mobile Developer",
-		company_name: "Serviciales.com S.A.S.",
-		icon: "/company/serviciales.jpg",
+		title: "Full Stack Developer",
+		company_name: "Hyperspace Internet Technologies, Inc.",
+		icon: "/company/hyperspace.png",
 		iconBg: "#E6DEDD",
-		date: "Jan 2020 - Nov 2021",
+		date: "Jan 2017 - Sep 2020",
 		points: [
-			"Built and maintained cross-platform mobile apps using React Native and Flutter.",
-			"Created onboarding flows, push notification systems, and in-app payment integrations.",
-			"Deployed apps to Google Play and App Store with CI/CD pipelines.",
-			"Collaborated with product managers and QA for sprint-based feature delivery.",
-			"Reduced crash rates by optimizing app performance and using error tracking tools."
-		],
-	},
-	{
-		title: "React Native Developer",
-		company_name: "MM Programación S.A.S.",
-		icon: "/company/mm.jpg",
-		iconBg: "#E6DEDD",
-		date: "Feb 2018 - Dec 2019",
-		points: [
-			"Developed mobile applications for logistics and client service management.",
-			"Implemented custom navigation, theming, and localization using React Native.",
-			"Integrated Firebase for authentication and real-time data sync.",
-			"Participated in UI/UX improvements and animated interactions.",
-			"Assisted in migrating legacy apps to modern frameworks.",
+			"Engineered modern, responsive websites including complex dashboards with React.js and Vue.js; developed interactive 3D animations and experiences using Three.js and WebGL for immersive web applications.",
+			"Developed RESTful microservices using Flask and Django, deployed on AWS servers leveraging Elastic Beanstalk (EBS) and EC2 for scalability and reliability.",
+			"Utilized Django's ORM and database APIs for efficient data modeling and querying of relational databases.",
+			"Contributed to the development of both public and private Shopify applications, using a combination of React, Vue.js, Node.js, PHP, and Django.",
+			"Developed cross-platform mobile applications using Capacitor, extending web applications built in Vue.js and React.js into fully functional native mobile apps for Android and iOS."
 		],
 	},
 ];
@@ -147,7 +134,7 @@ const testimonials = [
 		testimonial:
 			"Also do check out my Github Profile where I have shared all my codes from basic to advanced.",
 		name: "Wyatt Wyckoff",
-		image: "/tech/github.png",
+		image: "/tech/github1.png",
 		link: "https://github.com/wwyat9",
 	},
 ];
@@ -166,139 +153,7 @@ const projects :{
 	ios_link?: string;
 	deploy_link?: string;
 }[] = [
-	{
-		name: "Elite & Quality Date",
-		description:
-			"Exclusive dating app for successful and attractive singles, offering selective matching, verified profiles, and a premium, high-end dating experience.",
-		tags: [
-			{
-				name: "React Native",
-				color: "green-text-gradient",
-			},
-			{
-				name: "Node.js",
-				color: "orange-text-gradient",
-			},
-			{
-				name: "tailwind",
-				color: "blue-text-gradient",
-			},
-		],
-		image: "/projectimg/luxy_pro.png",
-		ios_link: "https://apps.apple.com/us/app/luxy-pro-elite-quality-date/id1089481539?platform=iphone",
-		android_link: "https://play.google.com/store/apps/details?id=com.luxypro",
-	},
-	{
-		name: "Music Streaming & Audio Control",
-		description:
-			"React Native music app streaming from YouTube & SoundCloud with equalizer, presets, skins, playlists, in-app purchases, and multilingual support for 21 languages.",
-		tags: [
-			{
-				name: "React Native",
-				color: "green-text-gradient",
-			},
-			{
-				name: "AVAudioEngine",
-				color: "orange-text-gradient",
-			},
-			{
-				name: "Core Data",
-				color: "blue-text-gradient",
-			},
-		],
-		image: "/projectimg/Silence_music.png",
-		ios_link: "https://apps.apple.com/us/app/silence-music/id1401084344?platform=iphone",
-	},
-	{
-		name: "Clothes Shopping App",
-		description:
-			"A cross-platform Flutter shopping app for Blue Layne Boutique with product browsing, cart, checkout, order tracking, discounts, SMS login, progressive image loading, and Firebase backend.",
-		tags: [
-			{
-				name: "Flutter",
-				color: "pink-text-gradient",
-			},
-			{
-				name: "Node.js",
-				color: "orange-text-gradient",
-			},
-			{
-				name: "Firebase",
-				color: "blue-text-gradient",
-			},
-			{
-				name: "GCP",
-				color: "yellow-text-gradient",
-			},
-		],
-		image: "/projectimg/blue_layne.png",
-		ios_link: "https://apps.apple.com/us/app/blue-layne/id1446296952?platform=iphone",
-	},
-	{
-		name: "Travel Guide App",
-		description:
-			"React Native travel guide for Corning & Southern Finger Lakes with maps, location-based features, trip planning, and local recommendations. Includes UI, performance, and workflow optimizations.",
-		tags: [
-			{
-				name: "React Native",
-				color: "green-text-gradient",
-			},
-			{
-				name: "Node.js",
-				color: "orange-text-gradient",
-			},
-			{
-				name: "Mapbox",
-				color: "blue-text-gradient",
-			},
-		],
-		image: "/projectimg/Explore_steuben.png",
-		ios_link: "https://apps.apple.com/us/app/explore-steuben/id1537133389",
-		android_link: "https://play.google.com/store/apps/details?id=com.visitwidget.steubencounty",
-	},
-	{
-		name: "Heart Rate Tracking MVP",
-		description:
-			"Flutter-based MVP for tracking heart rate with native iOS/Android UI, custom graph rendering, and architecture ready for future backend integration.",
-		tags: [
-			{
-				name: "Flutter",
-				color: "green-text-gradient",
-			},
-			{
-				name: "charts_flutter",
-				color: "orange-text-gradient",
-			},
-			{
-				name: "Supabase",
-				color: "blue-text-gradient",
-			},
-		],
-		image: "/projectimg/heart_rates.png",
-		ios_link: "https://apps.apple.com/us/app/measure-heart-rate/id1570945433",
-	},
-	{
-		name: "Job Networking & Finder",
-		description:
-			"A mobile platform connecting professionals with job opportunities through networking, real-time chat, and personalized recommendations. Built for fast, intuitive use on iOS and Android.",
-		tags: [
-			{
-				name: "React Native",
-				color: "green-text-gradient",
-			},
-			{
-				name: "Redux",
-				color: "orange-text-gradient",
-			},
-			{
-				name: "Firebase",
-				color: "blue-text-gradient",
-			},
-		],
-		image: "/projectimg/zaphire-mobile.png",
-		ios_link: "https://apps.apple.com/us/app/zaphire-network-job-finder/id1519816104",
-		android_link: "https://play.google.com/store/apps/details?id=com.taliber.zaphirelive.android.prod",
-	},
+
 	{
 		name: "Website for Zaphire",
 		description:
@@ -431,7 +286,7 @@ const projects :{
 		image: "/projectimg/mwmc.png",
 		deploy_link: "https://www.mwmc.com/",
 	},
-{
+	{
 		name: "Stair Configurator",
 		description:
 			"As the frontend developer, I built the UI using Three.js, ensuring a fast, mobile-first experience. I implemented booking workflows and optimized components for performance and scalability on Netlify hosting.",
@@ -490,6 +345,139 @@ const projects :{
 		],
 		image: "/projectimg/lasso_extension.png",
 		deploy_link: "https://chromewebstore.google.com/detail/screenshot-bookmark-manag/mpgmpojhkikacbjcdgibnhckgogphelc?pli=1",
+	},
+		{
+		name: "Elite & Quality Date",
+		description:
+			"Exclusive dating app for successful and attractive singles, offering selective matching, verified profiles, and a premium, high-end dating experience.",
+		tags: [
+			{
+				name: "React Native",
+				color: "green-text-gradient",
+			},
+			{
+				name: "Node.js",
+				color: "orange-text-gradient",
+			},
+			{
+				name: "tailwind",
+				color: "blue-text-gradient",
+			},
+		],
+		image: "/projectimg/luxy_pro.png",
+		ios_link: "https://apps.apple.com/us/app/luxy-pro-elite-quality-date/id1089481539?platform=iphone",
+		android_link: "https://play.google.com/store/apps/details?id=com.luxypro",
+	},
+	{
+		name: "Music Streaming & Audio Control",
+		description:
+			"React Native music app streaming from YouTube & SoundCloud with equalizer, presets, skins, playlists, in-app purchases, and multilingual support for 21 languages.",
+		tags: [
+			{
+				name: "React Native",
+				color: "green-text-gradient",
+			},
+			{
+				name: "AVAudioEngine",
+				color: "orange-text-gradient",
+			},
+			{
+				name: "Core Data",
+				color: "blue-text-gradient",
+			},
+		],
+		image: "/projectimg/Silence_music.png",
+		ios_link: "https://apps.apple.com/us/app/silence-music/id1401084344?platform=iphone",
+	},
+	{
+		name: "Clothes Shopping App",
+		description:
+			"A cross-platform Flutter shopping app for Blue Layne Boutique with product browsing, cart, checkout, order tracking, discounts, SMS login, progressive image loading, and Firebase backend.",
+		tags: [
+			{
+				name: "Flutter",
+				color: "pink-text-gradient",
+			},
+			{
+				name: "Node.js",
+				color: "orange-text-gradient",
+			},
+			{
+				name: "Firebase",
+				color: "blue-text-gradient",
+			},
+			{
+				name: "GCP",
+				color: "yellow-text-gradient",
+			},
+		],
+		image: "/projectimg/blue_layne.png",
+		ios_link: "https://apps.apple.com/us/app/blue-layne/id1446296952?platform=iphone",
+	},
+	{
+		name: "Travel Guide App",
+		description:
+			"React Native travel guide for Corning & Southern Finger Lakes with maps, location-based features, trip planning, and local recommendations. Includes UI, performance, and workflow optimizations.",
+		tags: [
+			{
+				name: "React Native",
+				color: "green-text-gradient",
+			},
+			{
+				name: "Node.js",
+				color: "orange-text-gradient",
+			},
+			{
+				name: "Mapbox",
+				color: "blue-text-gradient",
+			},
+		],
+		image: "/projectimg/Explore_steuben.png",
+		ios_link: "https://apps.apple.com/us/app/explore-steuben/id1537133389",
+		android_link: "https://play.google.com/store/apps/details?id=com.visitwidget.steubencounty",
+	},
+	{
+		name: "Heart Rate Tracking MVP",
+		description:
+			"Flutter-based MVP for tracking heart rate with native iOS/Android UI, custom graph rendering, and architecture ready for future backend integration.",
+		tags: [
+			{
+				name: "Flutter",
+				color: "green-text-gradient",
+			},
+			{
+				name: "charts_flutter",
+				color: "orange-text-gradient",
+			},
+			{
+				name: "Supabase",
+				color: "blue-text-gradient",
+			},
+		],
+		image: "/projectimg/heart_rates.png",
+		ios_link: "https://apps.apple.com/us/app/measure-heart-rate/id1570945433",
+	},
+	{
+		name: "Job Networking & Finder",
+		description:
+			"A mobile platform connecting professionals with job opportunities through networking, real-time chat, and personalized recommendations. Built for fast, intuitive use on iOS and Android.",
+		tags: [
+			{
+				name: "React Native",
+				color: "green-text-gradient",
+			},
+			{
+				name: "Redux",
+				color: "orange-text-gradient",
+			},
+			{
+				name: "Firebase",
+				color: "blue-text-gradient",
+			},
+		],
+		image: "/projectimg/zaphire-mobile.png",
+		ios_link: "https://apps.apple.com/us/app/zaphire-network-job-finder/id1519816104",
+		android_link: "https://play.google.com/store/apps/details?id=com.taliber.zaphirelive.android.prod",
 	},
 	// {
 	// 	name: "Sparkbright Engineering Portfolio",
